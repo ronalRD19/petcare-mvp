@@ -334,3 +334,7 @@ a.card:hover, .card-hover:hover { box-shadow: var(--shadow-hover); transform: tr
 .success-badge svg { width: 44px; height: 44px; }
 @keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .success-badge { animation: none; } }
+
+/* Pie siempre abajo */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; width: 100%; }
